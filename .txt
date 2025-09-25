@@ -1,0 +1,26 @@
+{
+  "username": "nafiwiz",
+  "firstname": "Nafiyad",
+  "lastname": "Assefa",
+  "email": "nafiyadasefa@gmail.com",
+  "password": "Nafiwiz98"
+}
+
+{
+    "username": "sweden-king",
+    "firstname": "Viktor",
+    "lastname": "Gyokeres",
+    "email": "viktorgyokeres@gmail.com",
+    "password": "Victor14"
+}
+
+
+
+
+
+
+-  replaces the askedBy field (which is just a user ID) with the actual user document, but only includes the username and email fields.
+
+
+To implement JWT middleware in Express, you create a function that checks for a token in the Authorization header, verifies it using jsonwebtoken, and attaches the decoded user info to req. This allows protected routes to access authenticated user data.
+
