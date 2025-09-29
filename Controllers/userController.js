@@ -48,13 +48,13 @@ export const loginUser = async (req, res) => {
     if (!existingUser) {
       return res
         .status(StatusCodes.BAD_REQUEST)
-        .json({ msg: "invalid credentials a" });
+        .json({ msg: "User by this email does not exist." });
     }
     const isMatch = await bcrypt.compare(password, existingUser.password);
     if (isMatch === false) {
       return res
         .status(StatusCodes.BAD_REQUEST)
-        .json({ msg: "invalid credentials b" });
+        .json({ msg: "Incorrect password please try again." });
     }
     const userInfo = {
       username: existingUser.username,
